@@ -63,9 +63,9 @@ export default function Page() {
         />
 
         <p className="frase">
-          Estamos nesse exato momento reconstruindo o{" "}
-          <strong>TabNews</strong>, um lugar na internet para quem trabalha com
-          tecnologia e precisa consumir conteúdos com valor concreto.
+          Estamos nesse exato momento reconstruindo o <strong>TabNews</strong>,
+          um lugar na internet para quem trabalha com tecnologia e precisa
+          consumir conteúdos com valor concreto.
         </p>
 
         {/* O total depende da API; o restante da página não precisa esperar. */}
