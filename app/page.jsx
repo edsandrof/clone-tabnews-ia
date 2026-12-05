@@ -52,6 +52,7 @@ export default function Page() {
       <div className="faixa" aria-hidden="true" />
 
       <div className="conteudo">
+        {/* eslint-disable-next-line @next/next/no-img-element -- GIF animado: next/image adicionaria JS de cliente sem ganho de LCP */}
         <img
           className="construcao"
           src="/construcao.gif"
