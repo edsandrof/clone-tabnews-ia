@@ -22,6 +22,7 @@ com auxílio de agentes.
 npm run dev     # servidor de desenvolvimento
 npm run build   # build de produção
 npm start       # rodar build de produção
+npm test        # build + testes de integração (Vitest), desliga o servidor no fim
 ```
 
 ## Convenções e observações

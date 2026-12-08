@@ -1,4 +1,4 @@
-name: Lint
+name: Qualidade
 
 on:
   pull_request:
@@ -22,6 +22,8 @@ jobs:
             script: npm run lint
           - check: Prettier
             script: npm run format:check
+          - check: Testes
+            script: npm test
     steps:
       - name: Checkout
         uses: actions/checkout@v7
