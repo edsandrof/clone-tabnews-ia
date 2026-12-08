@@ -8,7 +8,7 @@ describe("página inicial", () => {
     expect(resposta.status).toBe(200);
 
     const html = await resposta.text();
-    expect(html).toContain("Em Construção");
+    expect(html).toMatch(/<h1[^>]*>Em Construção<\/h1>/);
   });
 });
 
